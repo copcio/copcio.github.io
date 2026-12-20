@@ -23,3 +23,4 @@
 * [FUSION](http://forsys.sefs.uw.edu/fusion/fusionlatest.html)
 * [copc4R](https://github.com/bi0m3trics/copc4R)
 * [copcesium](https://github.com/Jangmyun/copcesium) - CesiumJS provider for real-time COPC point cloud streaming and rendering
+* [copc-tileset-provider](https://github.com/kunyoungparkk/COPCTilesetProvider) - CesiumJS library that streams COPC as 3D Tiles generated on the fly, built on copc.js
